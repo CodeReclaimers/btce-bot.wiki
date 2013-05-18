@@ -1,3 +1,5 @@
+Note: This document is Windows-specific since it seems that's what most people are using.  I'm assuming if you're on *nix you can figure out the equivalent actions, but if that's not the case please feel free to ask for help.
+
 0. Make sure you have Python installed.  Right now this code isn't compatible with Python3, so if you need to install Python, make sure to get the latest 2.x version (which at the moment is [2.7.4](http://python.org/download/releases/2.7.4/)). 
 1. Get the source code; the easiest way to do that is to download these two files:
    * https://github.com/alanmcintyre/btce-api/archive/master.zip
@@ -43,4 +45,8 @@
 
     >python hello-world-bot.py "C:\Users\Alan\My Documents\btce-keys.txt" 4.0 4.1 --live-trades
 
-And that should be it!
+And that should be it!  If you find this stuff useful please feel free to donate:
+
+> LTC LatrKXtfw66LQUURrxBzCE7cxFc9Sv8FWf
+
+> BTC 16vnh6gwFYLGneBa8JUk7NaXpEt3Qojqs1
