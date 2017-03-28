@@ -20,7 +20,7 @@ Note: This document is Windows-specific since it seems that's what most people a
 
 7. Install the btce-bot library into your Python setup:
 
-   >python setup.py install
+    >python setup.py install
 
 8. You'll need a file containing your key and secret data from BTC-e:
     * Go to your "profile" page and click the "API keys" button.
@@ -29,9 +29,11 @@ Note: This document is Windows-specific since it seems that's what most people a
     * Click "Save"
     * Create a new text file wherever you like on your computer (for example, I might use C:\Users\Alan\My Documents\btce-keys.txt).
     * Copy the "Key" and "Secret" fields into your text file, one on each line, and then add a third line with "1" in it.  You should end up with a file that has three lines looking something like this in it (you don't need any spaces before or after anything on these lines, or any blank lines, and of course your key and secret will be completely different):
-      >GZGQE3IY-8WHYJANV-S5DSYB5Z-BERG3J79-8K8NSSP6
-      >a034b00c827a84400956d697a7da0a216cb6cde9818ccf5346b3e0979a34fdfa
-      >1
+
+      >GZGQE3IY-8WHYJANV-S5DSYB5Z-BERG3J79-8K8NSSP6 
+      >a034b00c827a84400956d697a7da0a216cb6cde9818ccf5346b3e0979a34fdfa  
+      >1 
+
     * Save this file and close the text editor, but remember where you saved it.
 9. In the command window, go to the sample bot directory:
 
